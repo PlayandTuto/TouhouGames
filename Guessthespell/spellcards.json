@@ -201,5 +201,21 @@
   {"name":"\"The Phantom of the Grand Guignol\"","jp":"「グランギニョル座の怪人」","character":"Alice Margatroid","game":"IN","image":"img/Th08SC219.jpg","focus":[0.544,0.906],"mask":[[0.505,0.029,0.401,0.04],[0.003,0.029,0.245,0.031]]},
   {"name":"\"Scarlet Destiny\"","jp":"「スカーレットディスティニー」","character":"Remilia Scarlet","game":"IN","image":"img/Th08SC220.jpg","focus":[0.596,0.804],"mask":[[0.424,0.033,0.477,0.033],[0.005,0.022,0.195,0.031]]},
   {"name":"\"Saigyouji Parinirvana\"","jp":"「西行寺無余涅槃」","character":"Yuyuko Saigyouji","game":"IN","image":"img/Th08SC221.jpg","focus":[0.388,0.67],"mask":[[0.667,0.029,0.271,0.045],[0.005,0.029,0.227,0.022]]},
-  {"name":"\"Profound Danmaku Barrier -Dreams, Illusions, Bubbles, and Shadows-\"","jp":"「深弾幕結界　-夢幻泡影-」","character":"Yukari Yakumo","game":"IN","image":"img/Th08SC222.jpg","focus":[0.474,0.855],"mask":[[0.508,0.029,0.404,0.04],[0,0.027,0.214,0.036]]}
+  {"name":"\"Profound Danmaku Barrier -Dreams, Illusions, Bubbles, and Shadows-\"","jp":"「深弾幕結界　-夢幻泡影-」","character":"Yukari Yakumo","game":"IN","image":"img/Th08SC222.jpg","focus":[0.474,0.855],"mask":[[0.508,0.029,0.404,0.04],[0,0.027,0.214,0.036]]},
+  {"name":"Gust \"Wind God Girl\"","jp":"疾風「風神少女」","character":"Aya Shameimaru","game":"PoFV","image":"img/Th09Aya_Boss.jpg","focus":[0.622,0.466],"mask":[[0.285,0.096,0.417,0.033]]},
+  {"name":"Freeze Sign \"Cold Divinity\"","jp":"凍符「コールドディヴィニティー」","character":"Cirno","game":"PoFV","image":"img/Th09Cirno_Boss.jpg","focus":[0.264,0.359],"mask":[[0.087,0.094,0.816,0.036]]},
+  {"name":"Shinigami \"Higan Retour\"","jp":"死神「ヒガンルトゥール」","character":"Komachi Onozuka","game":"PoFV","image":"img/Th09Komachi_Boss.jpg","focus":[0.507,0.397],"mask":[[0.184,0.089,0.611,0.042]]},
+  {"name":"Noise Sign \"Lunasa Solo Live\"","jp":"騒符「ルナサ・ソロライブ」","character":"Lunasa Prismriver","game":"PoFV","image":"img/Th09Lunasa_Boss.jpg","focus":[0.358,0.799],"mask":[[0.306,0.717,0.01,0.04],[0.149,0.087,0.67,0.047]]},
+  {"name":"Noise Sign \"Lyrica Solo Live\"","jp":"騒符「リリカ・ソロライブ」","character":"Lyrica Prismriver","game":"PoFV","image":"img/Th09Lyrica_Boss.jpg","focus":[0.722,0.417],"mask":[[0.139,0.096,0.684,0.04]]},
+  {"name":"Magic Sign \"Illusion Star\"","jp":"魔符「イリュージョンスター」","character":"Marisa Kirisame","game":"PoFV","image":"img/Th09Marisa_Boss.jpg","focus":[0.615,0.33],"mask":[[0.132,0.096,0.722,0.042]]},
+  {"name":"Poison Sign \"A Poison for Melancholy\"","jp":"毒符「憂鬱の毒」","character":"Medicine Melancholy","game":"PoFV","image":"img/Th09Medicine_Boss.jpg","focus":[0.486,0.444],"mask":[[0.302,0.087,0.385,0.045]]},
+  {"name":"Noise Sign \"Merlin Happy Live\"","jp":"騒符「メルラン・ハッピーライブ」","character":"Merlin Prismriver","game":"PoFV","image":"img/Th09Merlin_Boss.jpg","focus":[0.76,0.337],"mask":[[0.073,0.098,0.816,0.033]]},
+  {"name":"Bird Sign \"Mysterious Song\"","jp":"鳥符「ミステリアスソング」","character":"Mystia Lorelei","game":"PoFV","image":"img/Th09Mystia_Boss.jpg","focus":[0.5,0.5],"mask":[[0.156,0.098,0.66,0.033]]},
+  {"name":"Spirit Sign \"Hakurei Illusion\"","jp":"霊符「博麗幻影」","character":"Reimu Hakurei","game":"PoFV","image":"img/Th09Reimu_Boss.jpg","focus":[0.417,0.4],"mask":[[0.271,0.087,0.444,0.045]]},
+  {"name":"Scatter Sign \"Luna Megalopolis (Dream of Prosperity)\"","jp":"散符「栄華之夢（ルナメガロポリス）」","character":"Reisen Udongein Inaba","game":"PoFV","image":"img/Th09Reisen_Boss.jpg","focus":[0.26,0.33],"mask":[[0.045,0.094,0.882,0.042]]},
+  {"name":"Time Sign \"Mysterious Jack\"","jp":"時符「ミステリアスジャック」","character":"Sakuya Izayoi","game":"PoFV","image":"img/Th09Sakuya_Boss.jpg","focus":[0.573,0.355],"mask":[[0.097,0.085,0.75,0.049]]},
+  {"name":"Rabbit Sign \"Bare White Rabbit of Inaba\"","jp":"兎符「因幡の素兎」","character":"Tewi Inaba","game":"PoFV","image":"img/Th09Tei_Boss.jpg","focus":[0.628,0.299],"mask":[[0.26,0.098,0.462,0.031]]},
+  {"name":"Hesitation Sign \"Half-Body Disillusion\"","jp":"迷符「半身大悟」","character":"Youmu Konpaku","game":"PoFV","image":"img/Th09Youmu_Boss.jpg","focus":[0.51,0.6],"mask":[[0.292,0.098,0.406,0.036]]},
+  {"name":"Fantasy \"The Beauties of Nature\"","jp":"幻想「花鳥風月、嘯風弄月」","character":"Yuuka Kazami","game":"PoFV","image":"img/Th09Yuka_Boss.jpg","focus":[0.563,0.583],"mask":[[0.142,0.096,0.677,0.04]]},
+  {"name":"Judgement \"Last Judgement\"","jp":"審判「ラストジャッジメント」","character":"Eiki Shiki, Yamaxanadu","game":"PoFV","image":"img/Th09Sikieiki_Boss.jpg","focus":[0.51,0.549],"mask":[[0.125,0.087,0.733,0.042]]}
 ]
