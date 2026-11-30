@@ -217,5 +217,12 @@
   {"name":"Rabbit Sign \"Bare White Rabbit of Inaba\"","jp":"兎符「因幡の素兎」","character":"Tewi Inaba","game":"PoFV","image":"img/Th09Tei_Boss.jpg","focus":[0.628,0.299],"mask":[[0.26,0.098,0.462,0.031]]},
   {"name":"Hesitation Sign \"Half-Body Disillusion\"","jp":"迷符「半身大悟」","character":"Youmu Konpaku","game":"PoFV","image":"img/Th09Youmu_Boss.jpg","focus":[0.51,0.6],"mask":[[0.292,0.098,0.406,0.036]]},
   {"name":"Fantasy \"The Beauties of Nature\"","jp":"幻想「花鳥風月、嘯風弄月」","character":"Yuuka Kazami","game":"PoFV","image":"img/Th09Yuka_Boss.jpg","focus":[0.563,0.583],"mask":[[0.142,0.096,0.677,0.04]]},
-  {"name":"Judgement \"Last Judgement\"","jp":"審判「ラストジャッジメント」","character":"Eiki Shiki, Yamaxanadu","game":"PoFV","image":"img/Th09Sikieiki_Boss.jpg","focus":[0.51,0.549],"mask":[[0.125,0.087,0.733,0.042]]}
+  {"name":"Judgement \"Last Judgement\"","jp":"審判「ラストジャッジメント」","character":"Eiki Shiki, Yamaxanadu","game":"PoFV","image":"img/Th09Sikieiki_Boss.jpg","focus":[0.51,0.549],"mask":[[0.125,0.087,0.733,0.042]]},
+  {"name":"Leaf Sign \"Falling Leaves of Madness\"","jp":"葉符「狂いの落葉」","character":"Shizuha Aki","game":"MoF","image":"img/Th10SC001.jpg","focus":[0.299,0.225],"mask":[[0.62,0.033,0.346,0.042],[0.01,0.022,0.172,0.033]]},
+  {"name":"Autumn Sign \"Autumn Sky\"","jp":"秋符「オータムスカイ」","character":"Minoriko Aki","game":"MoF","image":"img/Th10SC004.jpg","focus":[0.451,0.703],"mask":[[0.526,0.025,0.451,0.049],[0.01,0.02,0.169,0.027]]},
+  {"name":"Plenty Sign \"Owotoshi Harvester\"","jp":"豊符「オヲトシハーベスター」","character":"Minoriko Aki","game":"MoF","image":"img/Th10SC008.jpg","focus":[0.479,0.636],"mask":[[0.427,0.029,0.555,0.047],[0.01,0.022,0.167,0.027]]},
+  {"name":"Misfortune Sign \"Bad Fortune\"","jp":"厄符「バッドフォーチュン」","character":"Hina Kagiyama","game":"MoF","image":"img/Th10SC012.jpg","focus":[0.5,0.5]},
+  {"name":"Flawed Sign \"Broken Amulet\"","jp":"疵符「ブロークンアミュレット」","character":"Hina Kagiyama","game":"MoF","image":"img/Th10SC016.jpg","focus":[0.5,0.5],"mask":[[0.396,0.038,0.594,0.036],[0.008,0.02,0.203,0.027]]},
+  {"name":"Evil Spirit \"Misfortune's Wheel\"","jp":"悪霊「ミスフォーチュンズホイール」","character":"Hina Kagiyama","game":"MoF","image":"img/Th10SC020.jpg","focus":[0.5,0.5],"mask":[[0.318,0.04,0.672,0.033],[0.01,0.027,0.198,0.018]]},
+  {"name":"Wound Sign \"Pain Flow\"","jp":"創符「ペインフロー」","character":"Hina Kagiyama","game":"MoF","image":"img/Th10SC024.jpg","focus":[0.5,0.5],"mask":[[0.576,0.033,0.391,0.045],[0.008,0.027,0.185,0.018]]}
 ]
