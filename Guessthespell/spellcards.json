@@ -309,5 +309,6 @@
   {"name":"Rekindled \"The Embers of Love\"","jp":"復燃「恋の埋火」","character":"Koishi Komeiji","game":"SA","image":"img/Th11SC172.jpg","focus":[0.313,0.688],"mask":[[0.643,0.033,0.32,0.047],[0.016,0.025,0.18,0.022]]},
   {"name":"Depths \"Genetics of the Unconscious\"","jp":"深層「無意識の遺伝子」","character":"Koishi Komeiji","game":"SA","image":"img/Th11SC173.jpg","focus":[0.581,0.772],"mask":[[0.529,0.033,0.445,0.04],[0.003,0.022,0.201,0.022]]},
   {"name":"\"Philosophy of the Despised\"","jp":"「嫌われ者のフィロソフィ」","character":"Koishi Komeiji","game":"SA","image":"img/Th11SC174.jpg","focus":[0.482,0.77],"mask":[[0.49,0.031,0.487,0.045],[0.01,0.02,0.185,0.025]]},
-  {"name":"\"Subterranean Rose\"","jp":"「サブタレイニアンローズ」","character":"Koishi Komeiji","game":"SA","image":"img/Th11SC175.jpg","focus":[0.464,0.761],"mask":[[0.487,0.033,0.49,0.047],[0.01,0.025,0.195,0.029]]}
+  {"name":"\"Subterranean Rose\"","jp":"「サブタレイニアンローズ」","character":"Koishi Komeiji","game":"SA","image":"img/Th11SC175.jpg","focus":[0.464,0.761],"mask":[[0.487,0.033,0.49,0.047],[0.01,0.025,0.195,0.029]]},
+  {"name":"Rod Sign \"Busy Rod\"","jp":"棒符「ビジーロッド」","character":"Nazrin","game":"UFO","image":"img/","focus":[0.5,0.5]}
 ]
